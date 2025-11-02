@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+
+# Local configuration
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Android Studio captures
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated files
+bin/
+gen/
+
+# Logs
+*.log
+
+# Keystore files (nunca subas tus claves firmadas)
+*.jks
+*.keystore
+
+# Other
+*.apk
+*.ap_
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+
+# Ignore OS files
+Thumbs.db
+
